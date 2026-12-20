@@ -1,3 +1,4 @@
+# Day 4 is focused on for loop
 # for i in range(10):
 #     print(i)
 
